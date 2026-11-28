@@ -67,7 +67,7 @@ Focus: Computer Vision · Image Processing · Machine Learning · Classification
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/_.kirinath._/">
-    <img src="https://img.shields.io/badge/Instagram-0A66C2?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-fc1776?style=for-the-badge&logo=instagram&logoColor=white" />
 </p>
 
 <h3 align="center">
