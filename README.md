@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <img src="asset/banner.png" width="100%" />
 </p>
@@ -28,33 +26,33 @@ I believe in learning by building, experimenting with new technologies, and turn
 
 >
 
-🚀 Featured Projects
+<h2 align="left">Featured Projects</h2>
 
-- Eco-trek-Advisor — Intelligent Travel Planning
+- ### **Eco-trek-Advisor** — Intelligent Travel Planning
 
 A smart travel-planning platform focused on personalized journeys, budget management, route planning, weather information and sustainable travel insights.
 
 Focus: React · TypeScript · Flask · SQLite · AI Agents
 
-- Questify — Gamified AI Learning Platform
+- ### **Questify** — Gamified AI Learning Platform
 
 An AI-driven learning platform that transforms uploaded study materials into interactive learning experiences through quizzes, flashcards, challenges and gamified progress tracking.
 
 Focus: AI · RAG · Full-Stack Development · Gamification
 
-- NoTeAzE — Browser Notes Extension
+- ### **NoTeAzE** — Browser Notes Extension
 
 A Chrome extension for creating webpage-specific notes, organizing saved information and accessing notes associated with individual URLs.
 
 Focus: JavaScript · Chrome Extensions · Browser APIs
 
-- EnerGenAI — AI-Powered Energy Intelligence
+- ### **EnerGenAI** — AI-Powered Energy Intelligence
 
 An intelligent residential energy analytics platform combining machine learning, energy forecasting, unusual-consumption detection and Retrieval-Augmented Generation to provide explainable energy insights.
 
 Focus: Machine Learning · Forecasting · Anomaly Detection · RAG · Full-Stack Development
 
-- Near-Infrared Dorsal Hand Vein Classification 
+- ### **Near-Infrared Dorsal Hand Vein Classification** 
 
 A machine learning research project exploring dorsal hand vein-based biometric classification using image processing and classification techniques.
 
