@@ -62,6 +62,14 @@ Focus: Computer Vision · Image Processing · Machine Learning · Classification
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Masked-peculiarity&style=flat-square&color=36BCF7&label=PROFILE+VIEWS" />
 </p>
+<p align="center">
+  <a href="https://github.com/Masked-peculiarity">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/kirinath-k-1b3371323">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 <h3 align="center">
   Building • Learning • Experimenting • Improving
