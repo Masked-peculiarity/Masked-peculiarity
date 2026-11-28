@@ -58,6 +58,7 @@ A machine learning research project exploring dorsal hand vein-based biometric c
 
 Focus: Computer Vision · Image Processing · Machine Learning · Classification
 <br>
+<br>
 
 <p align="center">
   <a href="https://github.com/Masked-peculiarity">
