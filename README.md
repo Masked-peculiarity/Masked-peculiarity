@@ -57,7 +57,19 @@ Focus: Machine Learning · Forecasting · Anomaly Detection · RAG · Full-Stack
 A machine learning research project exploring dorsal hand vein-based biometric classification using image processing and classification techniques.
 
 Focus: Computer Vision · Image Processing · Machine Learning · Classification
+<br>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Masked-peculiarity&style=flat-square&color=36BCF7&label=PROFILE+VIEWS" />
+</p>
+
+<h3 align="center">
+  Building • Learning • Experimenting • Improving
+</h3>
+
+<p align="center">
+  <i>Turning ideas into intelligent solutions, one commit at a time.</i>
+</p>
 
 
 
