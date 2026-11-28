@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="assest/banner.png" width="100%" />
+  <img src="asset/banner.png" width="100%" />
 </p>
 
 <h1 align="center">
@@ -16,3 +16,8 @@
   Building intelligent applications at the intersection of
   AI, software engineering and real-world problem solving.
 </p>
+
+<p align="left">
+
+
+
